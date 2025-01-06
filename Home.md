@@ -161,12 +161,7 @@ Kit)</li>
 </tr>
 </tbody>
 </table>
-
-
  
-
-
-
 
 ## Emulation
 *  [Magic Engine](Magic_Engine)
@@ -198,18 +193,17 @@ Kit)</li>
 A special thanks to (alphabetically):
 
 
-|          |          |        |
-|-----------------------|------------------------|------------------------|
-| Bob Frasure          | David Michel           | Nimai Malle           |
-| Bt Garner            | David Shadoff          | Nodtveidt             |
-| Charles MacDonald    | Emanuel Schleussinger  | Olivier Jolly         |
-| Chris Covell         | Gravis                 | Paul Clifford         |
-| John Yu              | Jens Chr. Restmeier    | Ryphecha              |
-| Luke Sandel          | MooZ                   | Tomaitheous           |
-| NFG                  |                        |                        |
+| Name                 | Name                  | Name                  |
+|----------------------|-----------------------|-----------------------|
+| Bob Frasure          | Bt Garner             | Charles MacDonald     |
+| Chris Covell         | David Michel          | David Shadoff         |
+| Emanuel Schleussinger| Gravis                | Jens Chr. Restmeier   |
+| John Yu              | Luke Sandel           | MooZ                  |
+| NFG                  | Nimai Malle           | Nodtveidt             |
+| Olivier Jolly        | Paul Clifford         | Ryphecha              |
+| Tomaitheous          |                       |                       |
 
 
 
 
-
-And everyone that has helped keep the PC Engine alive.
+And everyone who has helped keep the PC Engine alive.
