@@ -101,25 +101,25 @@ IC)</li>
 <li><a href="MSM5205" title="wikilink">MSM5205</a> (ADPCM Decoder)</li>
 </ul></td>
 <td><ul>
-<li><a href="Memory_Map" title="wikilink">Memory Map</a></li>
-<li><a href="HuCard_Port" title="wikilink">HuCard Port</a></li>
-<li><a href="Expansion_Port" title="wikilink">Expansion Port</a></li>
-<li><a href="Controller_Port" title="wikilink">Controller Port</a></li>
+<li><a href="Memory-Map" title="wikilink">Memory Map</a></li>
+<li><a href="HuCard-Port" title="wikilink">HuCard Port</a></li>
+<li><a href="Expansion-Port" title="wikilink">Expansion Port</a></li>
+<li><a href="Controller-Port" title="wikilink">Controller Port</a></li>
 </ul></td>
 <td><ul>
 <li><a href="Controllers" title="wikilink">Controllers</a>
 <ul>
-<li><a href="Turbo_Pad" title="wikilink">Turbo Pad</a></li>
-<li><a href="Avenue_Pad_3" title="wikilink">Avenue Pad 3</a></li>
-<li><a href="Avenue_Pad_6" title="wikilink">Avenue Pad 6</a></li>
+<li><a href="Turbo-Pad" title="wikilink">Turbo Pad</a></li>
+<li><a href="Avenue-Pad-3" title="wikilink">Avenue Pad 3</a></li>
+<li><a href="Avenue-Pad-6" title="wikilink">Avenue Pad 6</a></li>
 <li><a href="Pachinko_Controller" title="wikilink">Pachinko
 Controller</a></li>
 </ul></li>
 <li><a href="HuCard" title="wikilink">HuCard</a></li>
-<li><a href="System_Card" title="wikilink">System Card</a></li>
-<li><a href="Arcade_Card" title="wikilink">Arcade Card</a></li>
-<li><a href="Super_CD·ROM²" title="wikilink">Super CD·ROM²</a></li>
-<li><a href="Memory_Backup_Devices" title="wikilink">Memory Backup
+<li><a href="System-Card" title="wikilink">System Card</a></li>
+<li><a href="Arcade-Card" title="wikilink">Arcade Card</a></li>
+<li><a href="Super-CD·ROM²" title="wikilink">Super CD·ROM²</a></li>
+<li><a href="Memory-Backup_Devices" title="wikilink">Memory Backup
 Devices</a></li>
 </ul></td>
 <td><ul>
