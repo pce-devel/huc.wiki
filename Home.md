@@ -184,7 +184,7 @@ Kit)</li>
 ## Software
 *  [System Card](System-Card)
 
-*  [Arcade Card](Arcade_Card)
+*  [Arcade Card](Arcade-Card)
 
 *  [Games](Games)
 
