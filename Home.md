@@ -182,7 +182,7 @@ Kit)</li>
 
 
 ## Software
-*  [System Card](System_Card)
+*  [System Card](System-Card)
 
 *  [Arcade Card](Arcade_Card)
 
