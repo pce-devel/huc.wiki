@@ -19,16 +19,16 @@ The Arcade Card has four individual port registers to access the 2 MB of memory.
 
 ## Images
 
-![Cover of Arcade Card Duo case](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/Arcade_Duo_-_cover.jpg)  
+[[/images/Arcade_Duo_-_cover.jpg]]  
 **Cover of Arcade Card Duo case**
 
-![Arcade Card Duo for Turbo Duo](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/arcduo.jpg)  
+[[/images/arcduo.jpg]]  
 **Arcade Card Duo for Turbo Duo**
 
-![Cover of Arcade Card Pro case](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/Arcade_Pro_-_cover.jpg)  
+[[/images/Arcade_Pro_-_cover.jpg]]  
 **Cover of Arcade Card Pro case**
 
-![Arcade Card Pro for Super CD·ROM²](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/arcpro.jpg)  
+[[/images/arcpro.jpg]]  
 **Arcade Card Pro for Super CD·ROM²**
 
 ---

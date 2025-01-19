@@ -1,9 +1,9 @@
 # Super CD·ROM²
 
-![Super CD·ROM²](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/PCEngine_SuperCDRom2.jpg)  
+[[/images/PCEngine_SuperCDRom2.jpg]]  
 **Super CD·ROM²**
 
-![Super CD·ROM² with interface unit](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/PC_Engine_CD-ROM2_Interface_Unit.jpg)  
+[[/images/PC_Engine_CD-ROM2_Interface_Unit.jpg]]  
 **Super CD·ROM² with interface unit**
 
 ---

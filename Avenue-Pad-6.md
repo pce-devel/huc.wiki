@@ -1,6 +1,6 @@
 # Avenue Pad 6
 
-![Avenue Pad 6](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/Avenue_Pad_6_-_with_box.jpg)  
+[[/images/Avenue_Pad_6_-_with_box.jpg]]  
 **Avenue Pad 6**
 
 ---
@@ -9,7 +9,7 @@
 
 **Model:** NAPD-1002  
 
-The Avenue Pad 6 had six buttons in place of the regular two on the [Turbo Pad](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/Turbo_Pad.png). It featured four switches:  
+The Avenue Pad 6 had six buttons in place of the regular two on the [Turbo Pad][[/images/Turbo_Pad.png]]. It featured four switches:  
 - SlowMo  
 - Turbo for I  
 - Turbo for II  
@@ -32,15 +32,15 @@ The Avenue Pad 6 had six buttons in place of the regular two on the [Turbo Pad](
 
 ## Images
 
-![Front of Avenue Pad 6 box](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/Avenue_Pad_6_-_box_front.jpg)  
+[[/images/Avenue_Pad_6_-_box_front.jpg]]  
 **Front of Avenue Pad 6 box**
 
-![Back of Avenue Pad 6 box](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/Avenue_Pad_6_-_box_back.jpg)  
+[[/images/Avenue_Pad_6_-_box_back.jpg]]  
 **Back of Avenue Pad 6 box**
 
-![Avenue Pad 6 - Slanted](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/Avenue_Pad_6_-_slanted.jpg)  
+[[/images/Avenue_Pad_6_-_slanted.jpg]]  
 
-![Avenue Pad 6 - With Box](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/Avenue_Pad_6_-_with_box.jpg)  
+[[/images/Avenue_Pad_6_-_with_box.jpg]]  
 
 ---
 
@@ -58,12 +58,12 @@ The PC Engine controller uses a **74HC157 IC**, which is a quad 2-line-to-1-line
 
 ## Schematics
 
-![Front of Avenue Pad 6 PCB](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/Avenue_Pad_6_-_PCB_front.jpg)  
+[[/images/Avenue_Pad_6_-_PCB_front.jpg]]  
 **Front of Avenue Pad 6 PCB**
 
-![Back of Avenue Pad 6 PCB](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/Avenue_Pad_6_-_PCB_back.jpg)  
+[[/images/Avenue_Pad_6_-_PCB_back.jpg]]  
 **Back of Avenue Pad 6 PCB**
 
-![PCE Pad 6](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/PCEpad6.png)  
+[[/images/PCEpad6.png]]  
 
-![Avenue Pad 6 Schematic](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/Avenue_Pad_6_Schematic.png)
+[[/images/Avenue_Pad_6_Schematic.png]]
