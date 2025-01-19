@@ -1,6 +1,7 @@
 # Game Development
 ## HuC (Compiler) 
-
+# Setup
+  
 ### Setup
 
 
@@ -16,10 +17,10 @@
 
 |  |  |  |  |  |    
 |------------------------------------|----------------------------------------|----------------------------------|-----------------------------------------------|--------------------------------------|
- | [Function Index](Function-Index) |  [Full Function List](Full-Function-List) | | | |
- | [Video Functions](Video-Functions) | [Palette Functions](Palette-Functions) | [Font Functions](Font-Functions) | [Text Output Functions](Text-Output-Functions) | [String Functions](String-Functions) |
-| [Tile and Map Functions](Tile-and-Map-Functions) | [Pixel Graphics Functions](Pixel-Graphics-Functions) | [Sprite Functions](Sprite-Functions) | [Gamepad Functions](Gamepad-Functions) | [Mouse Functions](Mouse-Functions) |
-| [Backup RAM Functions](Backup-RAM-Functions) | [CDROM Functions](CDROM-Functions) | [ADPCM Functions](ADPCM-Functions) | [Arcade Card Functions](Arcade-Card-Functions) | [Misc Functions](Misc-Functions) |
+ | ![Function Index](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-List.png) [Function Index](Function-Index) | ![Function Index](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-List.png) [Full Function List](Full-Function-List) | | | |
+ |![Video Functions](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-Video.png) [Video Functions](Video-Functions) |![Palette Functions](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-Palette.png) [Palette Functions](Palette-Functions) |![Font Functions](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-Font_file.png)  [Font Functions](Font-Functions) | ![Text Output Functions](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-Typewriter.png) [Text Output Functions](Text-Output-Functions) |![String Functions](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-Quill.png)  [String Functions](String-Functions) |
+|  ![Tile and Map Functions](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-tilemap.png)  [Tile and Map Functions](Tile-and-Map-Functions) |![Pixel Graphics Functions](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-Drawing.png) [Pixel Graphics Functions](Pixel-Graphics-Functions) |![Sprite Functions](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-SantaSprite.png)  [Sprite Functions](Sprite-Functions) | ![Gamepad Functions](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-Gamepad.png) [Gamepad Functions](Gamepad-Functions) | ![Mouse Functions](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-Mouse.png)[Mouse Functions](Mouse-Functions) |
+|![Backup RAM Functions](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-Microchip.png) [Backup RAM Functions](Backup-RAM-Functions) |  ![CDROM Functions](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-Data_CD.png)[CDROM Functions](CDROM-Functions) |![ADPCM Functions](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-Audio_CD.png) [ADPCM Functions](ADPCM-Functions) |  ![Arcade Card Functions](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-Capital_A.png) [Arcade Card Functions](Arcade-Card-Functions) | ![Misc Functions](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-Misc.png) [Misc Functions](Misc-Functions) |
 
 
 
