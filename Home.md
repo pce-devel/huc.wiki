@@ -1,11 +1,13 @@
 # Game Development
-## HuC (Compiler)
+## HuC (Compiler) 
+
 ### Setup
 
 
 |   |   |   |   |
 |---|---|---|---|
-| [HuC Setup](HuC-Setup) | [Small C Info](Small-C-Info) | [Pragmas](Pragmas) | [HuC Header File](HuC-Header-File) |
+| ![Box and CD-ROM](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-Box_and_cdrom.png) [HuC Setup](HuC-Setup) | ![HuC Logo](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/57px-gold-letter-c.jpg) [Small C Info](Small-C-Info) | ![Blocks](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-Blocks.png) [Pragmas](Pragmas) | ![Header File](https://raw.githubusercontent.com/pce-devel/huc/master/wiki/images/64px-HeaderFile.png) [HuC Header File](HuC-Header-File) |
+ 
 
 ### Functions
  
