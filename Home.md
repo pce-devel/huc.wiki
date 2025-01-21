@@ -15,12 +15,12 @@
 
 
 
-|  |  |  |  |  |    
-|------------------------------------|----------------------------------------|----------------------------------|-----------------------------------------------|--------------------------------------|
- | [[/images/64px-List.png]] [Function Index](Function-Index) | [[/images/64px-List.png]] [Full Function List](Full-Function-List) | | | |
- | [[/images/64px-Video.png]] [Video Functions](Video-Functions) | [[/images/64px-Palette.png]] [Palette Functions](Palette-Functions) | [[/images/64px-Font_file.png]] [Font Functions](Font-Functions) | [[/images/64px-Typewriter.png]] [Text Output Functions](Text-Output-Functions) | [[/images/64px-Quill.png]] [String Functions](String-Functions) |
-| [[/images/64px-tilemap.png]] [Tile and Map Functions](Tile-and-Map-Functions) | [[/images/64px-Drawing.png]] [Pixel Graphics Functions](Pixel-Graphics-Functions) | [[/images/64px-SantaSprite.png]] [Sprite Functions](Sprite-Functions) | [[/images/64px-Gamepad.png]] [Gamepad Functions](Gamepad-Functions) | [[/images/64px-Mouse.png]][Mouse Functions](Mouse-Functions) |
-| [[/images/64px-Microchip.png]] [Backup RAM Functions](Backup-RAM-Functions) | [[/images/64px-Data_CD.png]][CDROM Functions](CDROM-Functions) | [[/images/64px-Audio_CD.png]] [ADPCM Functions](ADPCM-Functions) | [[/images/64px-Capital_A.png]] [Arcade Card Functions](Arcade-Card-Functions) | [[/images/64px-Misc.png]] [Misc Functions](Misc-Functions) |
+|                          |                           |                         |                            |                 |                           |                         |                                |                 |                           |
+|--------------------------|---------------------------|-------------------------|----------------------------|-----------------|---------------------------|-------------------------|------------------------------|-----------------|---------------------------|
+| [[/images/64px-List.png]] | [Function Index](Function-Index) | [[/images/64px-List.png]] | [Full Function List](Full-Function-List) |                 |                           |                         |                                |                 |                           |
+| [[/images/64px-Video.png]] | [Video Functions](Video-Functions) | [[/images/64px-Palette.png]] | [Palette Functions](Palette-Functions) | [[/images/64px-Font_file.png]] | [Font Functions](Font-Functions) | [[/images/64px-Typewriter.png]] | [Text Output Functions](Text-Output-Functions) | [[/images/64px-Quill.png]] | [String Functions](String-Functions) |
+| [[/images/64px-tilemap.png]] | [Tile and Map Functions](Tile-and-Map-Functions) | [[/images/64px-Drawing.png]] | [Pixel Graphics Functions](Pixel-Graphics-Functions) | [[/images/64px-SantaSprite.png]] | [Sprite Functions](Sprite-Functions) | [[/images/64px-Gamepad.png]] | [Gamepad Functions](Gamepad-Functions) | [[/images/64px-Mouse.png]] | [Mouse Functions](Mouse-Functions) |
+| [[/images/64px-Microchip.png]] | [Backup RAM Functions](Backup-RAM-Functions) | [[/images/64px-Data_CD.png]] | [CDROM Functions](CDROM-Functions) | [[/images/64px-Audio_CD.png]] | [ADPCM Functions](ADPCM-Functions) | [[/images/64px-Capital_A.png]] | [Arcade Card Functions](Arcade-Card-Functions) | [[/images/64px-Misc.png]] | [Misc Functions](Misc-Functions) |
 
 
 
